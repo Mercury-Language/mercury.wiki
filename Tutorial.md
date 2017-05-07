@@ -5,14 +5,12 @@ Here is a rough outline for a tutorial that I think we could write together on t
       - compiling and running
       - brief introduction to state variables
 
-  * factorial
-      - builtin ints, integer arithmetic
+  * [[Factorial]]
       - function syntax
-      - operators
-      - variables (aside on type inference)
+      - variables
       - if-then-else
       - recursion
-      - comment syntax
+      - builtin ints, integer arithmetic
 
   * builtin types
       - int, float, string, char
@@ -27,6 +25,10 @@ Here is a rough outline for a tutorial that I think we could write together on t
       - polymorphic types (maybe(T))
       - recursive types
       - equality
+
+  * predicates and functions
+      - enough to write the code to follow
+      - mention comment syntax somewhere
 
   * lists
       - nil and cons
@@ -43,13 +45,7 @@ Here is a rough outline for a tutorial that I think we could write together on t
       - example: reading/writing files
       - example: data terms
 
-  * predicates and functions
-      - goals
-      - calls
-      - conjunction
-      - negation
-      - unification with head variables
-      - multiple return values
+  * predicates and functions (again?)
 
   * modes
       - pred-mode syntax expanded
