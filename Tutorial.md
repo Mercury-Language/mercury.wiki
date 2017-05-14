@@ -1,5 +1,7 @@
 Here is a rough outline for a tutorial that I think we could write together on the wiki. Feel free to rearrange into an order makes more sense to you, add new suggestions, or write a page yourself. You don't have to be a Mercury developer! It's a tutorial, it doesn't need to be rigorous. It's a wiki, the writing doesn't need to be high quality.
 
+The expected audience is someone with some or a lot of programming experience, possibly in functional programming languages, probably not proficient in Prolog.
+
   * [[Hello, World!]]
       - basic program structure
       - compiling and running
@@ -12,11 +14,13 @@ Here is a rough outline for a tutorial that I think we could write together on t
       - recursion
       - builtin ints, integer arithmetic
 
-  * builtin types
+  * [[Comments]]
+
+  * [[Builtin types]]
       - int, float, string, char
-      - type conversion - there is none
       - tuples
       - state-of-the-world
+      - type conversion
 
   * user-defined types
       - construction, deconstruction
