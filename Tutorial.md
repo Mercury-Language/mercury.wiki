@@ -16,6 +16,8 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Comments]]
 
+  * Variables
+
   * [[Builtin types]]
       - int, float, string, char
       - tuples
@@ -31,8 +33,24 @@ The expected audience is someone with some or a lot of programming experience, p
       - equality
 
   * predicates and functions
-      - enough to write the code to follow
-      - mention comment syntax somewhere
+
+  * modes
+      - pred-mode syntax expanded
+      - multiple modes and procedures
+      - briefly touch on uniqueness
+
+  * determinism
+      - semidet, true, fail
+      - nondet and backtracking
+      - negation again?
+      - switches (re-emphasise)
+
+  * goals
+      - conjunction, disjunction, negation, etc.
+
+  * terms
+
+  * unification
 
   * lists
       - nil and cons
@@ -40,6 +58,8 @@ The expected audience is someone with some or a lot of programming experience, p
       - example: reverse
       - example: append
       - example: merge sort
+
+  * maybe types
 
   * input and output
       - something about purity
@@ -49,26 +69,14 @@ The expected audience is someone with some or a lot of programming experience, p
       - example: reading/writing files
       - example: data terms
 
-  * predicates and functions (again?)
-
-  * modes
-      - pred-mode syntax expanded
-      - multiple modes and procedures
-      - example: table of data
-      - briefly touch on uniqueness
-
-  * determinism
-      - semidet, true, fail
-      - nondet and backtracking
-      - negation again?
-      - switches (re-emphasise)
+  * [[RPN calculator]]
 
   * higher-order programming
       - foldl
       - currying
       - lambda
 
-  * working with maps
+  * maps
 
   * modules
       - interface and implementation
@@ -79,9 +87,9 @@ The expected audience is someone with some or a lot of programming experience, p
       - nested modules
       - mutable variables
 
-  * more on types
+  * more on types (separate pages for each)
       - abstract types (needs modules to make sense)
-      - equivalence types
+      - equivalence types (can be much earlier)
       - record syntax
       - univ
       - existentially-quantified types
@@ -104,3 +112,5 @@ The expected audience is someone with some or a lot of programming experience, p
   * profiling
 
   * insts
+
+  * glossary
