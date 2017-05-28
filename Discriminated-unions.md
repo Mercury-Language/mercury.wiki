@@ -25,8 +25,8 @@ The compiler will reject code which tries to make use of constructors
 which were not defined or imported, preventing mistakes.
 
 
-Constructors arguments
-----------------------
+Constructors with arguments
+---------------------------
 
 Each data constructor in the type definition may have arguments.
 
@@ -45,7 +45,7 @@ top-level constructor must have three arguments of the right types,
 including two sub-trees. A term matching the type is `branch(leaf(1), 2,
 branch(leaf(3), 4, leaf(5)))`.
 
-You probably have realised that an enumeration is just a discriminated
+An enumeration is just a discriminated
 union where none of the constructors have arguments.
 
 
@@ -88,7 +88,7 @@ Named fields
 
 The fields of a data constructor may be labelled using the syntax
 `FIELDNAME :: FIELDTYPE`. One reason to label fields is to make the type
-definition more readable.
+definition more obvious.
 
 ```mercury
 :- type circle
@@ -131,7 +131,7 @@ UnitCircle = circle(X, Y, 1.0)
 ```
 
 We will have more to say about named fields and record syntax after we
-introduce more of the language
+introduce more of the language.
 
 
 Overloading
@@ -233,7 +233,7 @@ We can also write the `list(T)` type definition as:
     ;       '[|]'(T, list(T)).
 ```
 
-That might make it a little more obvious. A list is either the empty list
+That might be a little clearer. A list is either the empty list
 `[]`, or a non-empty list with a top-level constructor `[|]` with two
 arguments, the head of the list and the rest of the list.
 We will probably devote a chapter to working with lists.
