@@ -24,13 +24,9 @@ The expected audience is someone with some or a lot of programming experience, p
       - state-of-the-world
       - type conversion
 
-  * user-defined types
-      - construction, deconstruction
-      - enumerations
-      - discriminated unions
-      - polymorphic types (maybe(T))
-      - recursive types
-      - equality
+  * [[Discriminated unions]]
+
+  * equivalence types
 
   * predicates and functions
 
@@ -58,8 +54,6 @@ The expected audience is someone with some or a lot of programming experience, p
       - example: reverse
       - example: append
       - example: merge sort
-
-  * maybe types
 
   * input and output
       - something about purity
@@ -89,7 +83,6 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * more on types (separate pages for each)
       - abstract types (needs modules to make sense)
-      - equivalence types (can be much earlier)
       - record syntax
       - univ
       - existentially-quantified types
