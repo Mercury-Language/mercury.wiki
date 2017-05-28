@@ -26,7 +26,7 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Discriminated unions]]
 
-  * equivalence types
+  * [[Equivalence types]]
 
   * predicates and functions
 
