@@ -72,6 +72,10 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * maps
 
+  * sets
+
+  * processing command line options
+
   * modules
       - interface and implementation
       - imports
