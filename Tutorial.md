@@ -16,7 +16,7 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Comments]]
 
-  * Variables
+  * Terms and variables
 
   * [[Builtin types]]
       - int, float, string, char
@@ -28,25 +28,13 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Equivalence types]]
 
-  * predicates and functions
+  * [[Predicates and functions]]
 
-  * modes
-      - pred-mode syntax expanded
-      - multiple modes and procedures
-      - briefly touch on uniqueness
+  * basic goals
+      - conjunction, disjunction, negation, true, fail, etc.
+      - switches
 
-  * determinism
-      - semidet, true, fail
-      - nondet and backtracking
-      - negation again?
-      - switches (re-emphasise)
-
-  * goals
-      - conjunction, disjunction, negation, etc.
-
-  * terms
-
-  * unification
+  * unification algorithm
 
   * lists
       - nil and cons
@@ -64,6 +52,8 @@ The expected audience is someone with some or a lot of programming experience, p
       - example: data terms
 
   * [[RPN calculator]]
+
+  * uniqueness
 
   * higher-order programming
       - foldl
