@@ -30,9 +30,8 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Predicates and functions]]
 
-  * basic goals
+  * [[Basic goals]]
       - conjunction, disjunction, negation, true, fail, etc.
-      - switches
 
   * unification algorithm
 
