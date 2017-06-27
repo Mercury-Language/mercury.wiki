@@ -49,8 +49,8 @@ An enumeration is just a discriminated
 union where none of the constructors have arguments.
 
 
-Polymophic types
-----------------
+Polymorphic types
+-----------------
 
 Types may be parameterised with type variables. Type variables begin
 with an uppercase letter or underscore, just like program variables.
