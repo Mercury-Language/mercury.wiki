@@ -35,12 +35,7 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * unification algorithm
 
-  * lists
-      - nil and cons
-      - example: length (multiple clauses, switches)
-      - example: reverse
-      - example: append
-      - example: merge sort
+  * [[Lists]]
 
   * input and output
       - something about purity
