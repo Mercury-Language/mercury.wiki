@@ -284,7 +284,7 @@ exactly the second input list, so the result *can* share memory with the
 second input list. However, the procedure must allocate a cons cell for
 every element in the first input list to construct the result list.
 
-We can count how many memory allocations that will be incurred:
+We can count how many memory allocations will be incurred:
 
   - `reverse([], [])` allocates 0 cons cells.
     `[]` is a constant term that does not require memory allocation.
@@ -310,8 +310,8 @@ We can count how many memory allocations that will be incurred:
       - call `append([3, 2], [1], Reverse)` - allocates 2 cons cells
       - for a total of 6 cons cells
 
-In general, this definition of `reverse/2` will allocate *n*² memory cells for
-an input list of length *n*, which is a lot of unnecessary garbage.
+In general, this definition of `reverse/2` will allocate (n+1)*n/2 memory cells for
+an input and output list of length *n*, a lot of unnecessary garbage. 
 
 A better implementation of `reverse/2` builds up the output list as we
 go down the input list. This implementation allocates one cons cell for
