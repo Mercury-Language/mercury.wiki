@@ -4,14 +4,16 @@ Factorial
 Let's look at a slightly less trivial program. Here is a function that
 computes the factorial of a non-negative integer.
 
-    :- func factorial(int) = int.
+```mercury
+:- func factorial(int) = int.
 
-    factorial(N) =
-        ( if N = 0 then
-            1
-        else
-            N * factorial(N - 1)
-        ).
+factorial(N) =
+    ( if N = 0 then
+        1
+    else
+        N * factorial(N - 1)
+    ).
+```
 
 Similar to a predicate declaration, the first line declares a function named
 `factorial` that takes an argument of type `int` and returns a result of type
@@ -123,30 +125,32 @@ The full program
 To use the function in a program, we require much the same boilerplate as
 before:
 
-    :- module factorial.
-    :- interface.
+```mercury
+:- module factorial.
+:- interface.
 
-    :- import_module io.
+:- import_module io.
 
-    :- pred main(io::di, io::uo) is det.
+:- pred main(io::di, io::uo) is det.
 
-    :- implementation.
+:- implementation.
 
-    :- import_module int.
+:- import_module int.
 
-    :- func factorial(int) = int.
+:- func factorial(int) = int.
 
-    factorial(N) =
-        ( if N = 0 then
-            1
-        else
-            N * factorial(N - 1)
-        ).
+factorial(N) =
+    ( if N = 0 then
+        1
+    else
+        N * factorial(N - 1)
+    ).
 
-    main(!IO) :-
-        F = factorial(5),
-        write_int(F, !IO),
-        nl(!IO).
+main(!IO) :-
+    F = factorial(5),
+    write_int(F, !IO),
+    nl(!IO).
+```
 
 You can save this to a file `factorial.m` and compile it with `mmc
 factorial.m`.

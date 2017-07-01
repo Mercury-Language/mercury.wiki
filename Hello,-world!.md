@@ -3,17 +3,19 @@ Compiling your first Mercury program
 
 Here is the traditional first program in Mercury:
 
-    :- module hello.
-    :- interface.
+```mercury
+:- module hello.
+:- interface.
 
-    :- import_module io.
+:- import_module io.
 
-    :- pred main(io::di, io::uo) is det.
+:- pred main(io::di, io::uo) is det.
 
-    :- implementation.
+:- implementation.
 
-    main(!IO) :-
-        write_string("Hello, world!\n", !IO).
+main(!IO) :-
+    write_string("Hello, world!\n", !IO).
+```
 
 Save this in a file called `hello.m`, then you can compile it like this:
 
@@ -64,8 +66,10 @@ An exclamation mark (!) followed by a variable name is called a *state
 variable* and represents two automatically numbered variables.
 Another way to write the clause without using state variables is this:
 
-    main(IO0, IO) :-
-        write_string("Hello, world!\n", IO0, IO).
+```mercury
+main(IO0, IO) :-
+    write_string("Hello, world!\n", IO0, IO).
+```
 
 It works like this: a Mercury program enters `main`
 with a value representing the "state-of-the-world" at that point,
@@ -78,16 +82,20 @@ When `main` exits, the value of `IO` is returned to its caller.
 To make two calls to `write_string`, we could write the following.
 Notice the use of comma (,) to join two calls in the body.
 
-    main(IO0, IO) :-
-        write_string("Hello, ", IO0, IO1),
-        write_string("world!\n", IO1, IO).
+```mercury
+main(IO0, IO) :-
+    write_string("Hello, ", IO0, IO1),
+    write_string("world!\n", IO1, IO).
+```
 
 For three calls:
 
-    main(IO0, IO) :-
-        write_string("Goodbye, ", IO0, IO1),
-        write_string("cruel ", IO1, IO2),
-        write_string("world.\n", IO2, IO).
+```mercury
+main(IO0, IO) :-
+    write_string("Goodbye, ", IO0, IO1),
+    write_string("cruel ", IO1, IO2),
+    write_string("world.\n", IO2, IO).
+```
 
 To call `write_string` you must provide an `io` value as input, and
 you get a new value back out as output. (We will explain why in future.)
@@ -95,10 +103,12 @@ It quickly becomes tedious to number variables manually, which is why we
 introduce state variables so soon. The previous predicate can be written
 more conveniently:
 
-    main(!IO) :-
-        write_string("Goodbye, ", !IO),
-        write_string("cruel ", !IO),
-        write_string("world.\n", !IO).
+```mercury
+main(!IO) :-
+    write_string("Goodbye, ", !IO),
+    write_string("cruel ", !IO),
+    write_string("world.\n", !IO).
+```
 
 Each occurrence of a state variable will be expanded out by the compiler into
 two normal variables, numbered in an obvious way. State variables make it
