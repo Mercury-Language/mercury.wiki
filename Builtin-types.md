@@ -17,11 +17,13 @@ The `int` type represents signed integer numbers.
 Integer literals are written in decimal, hexadecimal, octal or binary like
 this:
 
-    1234
-    -1234
-    0xabcd          (hexadecimal)
-    0o177           (octal)
-    0b11011011      (binary)
+```mercury
+1234
+-1234
+0xabcd          hexadecimal
+0o177           octal
+0b11011011      binary
+```
 
 Recent versions of the compiler also allow underscores within integer
 literals to improve readability.
@@ -31,15 +33,17 @@ and compared for inequality with the `\=` operator.
 Other common operations are available in the `int` standard library module,
 e.g.
 
-    < > =< >=
-    + - * /
-    mod
-    rem
-    <<          left shift
-    >>          right shift
-    /\          bitwise and
-    \/          bitwise or
-    \           bitwise complement
+```mercury
+< > =< >=
++ - * /
+mod
+rem
+<<          left shift
+>>          right shift
+/\          bitwise and
+\/          bitwise or
+\           bitwise complement
+```
 
 The less-than-or-greater operator is `=<`. The `<=` operator
 is used as an arrow elsewhere.
@@ -62,9 +66,11 @@ The `float` type represents double-precision floating point values (64-bits).
 Floating point numbers are written in the conventional manner of programming
 languages:
 
-     1.414
-     1414e-3
-     0.01414E2
+```mercury
+1.414
+1414e-3
+0.01414E2
+```
 
 Recent versions of the compiler allow underscores within float literals to
 improve readability.
@@ -86,7 +92,9 @@ The `string` type represents a sequence of Unicode characters.
 A string literal is written as a sequence of characters between double
 quotes:
 
-    "this is a string"
+```mercury
+"this is a string"
+```
 
 String literals may contain backslash escapes.
 
@@ -108,7 +116,9 @@ String literals may contain backslash escapes.
 Another way to include a double quote in a string is to use two adjacent
 double quotes:
 
-    "I said ""oops""."
+```mercury
+"I said ""oops""."
+```
 
 Strings literals may continue over multiple lines. A backslash followed
 immediately by a newline will be deleted (both the backslash and the
@@ -194,16 +204,22 @@ So we can build up tuples.
 To get the arguments of a tuple, we can unify it with a term containing
 variables not yet bound to any values ("free"):
 
-    Pair = {First, Second}
+```mercury
+Pair = {First, Second}
+```
 
 or, equivalently:
 
-    {First, Second} = Pair
+```mercury
+{First, Second} = Pair
+```
 
 Assume `Pair` is `{1, "apple"}`. Unification proceeds like this.
 (Note that it happens at compile time.)
 
-    {1, "apple"} = {First, Second}
+```mercury
+{1, "apple"} = {First, Second}
+```
 
 To unify two tuple terms, both tuples must have the same number of
 arguments (the same arity). Actually, Mercury requires both sides of
@@ -211,8 +227,10 @@ the unification to have the same type so trying to unify tuples with
 different arities would be a compile-time error.
 The next step is to unify each of the corresponding arguments:
 
-    1 = First,
-    "apple" = Second
+```mercury
+1 = First,
+"apple" = Second
+```
 
 If `First` and `Second` are both free then these unifications must succeed,
 and then we can refer to the arguments of `Pair`.
@@ -265,45 +283,54 @@ We use module-qualified names below so you know which modules are required,
 but you may prefer to leave off the module qualifiers if it's clear enough.
 
   * int to float
-
+    ```mercury
         Flt = float.float(Int)
+    ```
 
   * float to int
-
+    ```mercury
         Int = float.ceiling_to_int(Flt)
         Int = float.floor_to_int(Flt)
         Int = float.round_to_int(Flt)
         Int = float.truncate_to_int(Flt)
+    ```
 
   * int to string
-
+    ```mercury
         Str = string.from_int(Int)
         Str = string.int_to_base_string(Int, Base)
+    ```
 
   * float to string
-
+    ```mercury
         Str = string.from_float(Flt)
+    ```
 
   * string to int
-
+    ```mercury
         string.to_int(Str, Int)                     % can fail
         string.base_string_to_int(Base, Str, Int)   % can fail
+    ```
 
   * string to float
-
+    ```mercury
         string.to_float(Str, Flt)                   % can fail
+    ```
 
   * char to int
-
+    ```mercury
         Int = char.to_int(Char)
+    ```
 
   * int to char
-
+    ```mercury
         char.from_int(Int, Char)                    % can fail
+    ```
 
   * char to string
-
+    ```mercury
         Str = string.from_char(Char)
+    ```
 
 
 Questions
