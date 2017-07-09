@@ -47,6 +47,8 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[RPN calculator]]
 
+  * [[Zebra puzzle]]
+
   * uniqueness
 
   * higher-order programming
