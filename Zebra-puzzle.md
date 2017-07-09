@@ -496,11 +496,12 @@ main(!IO) :-
     ).
 ```
 
-"cc-ness" propagates up the call graph. A goal that calls a `cc_multi` or
-`cc_nondet` procedure will have determinism `cc_multi` or `cc_nondet`.
-The procedure that contains the goal will also be `cc_multi` or
-`cc_nondet` unless the "cc-ness" is explicitly cast away (see the
-reference manual).
+A committed-choice procedure can only be called in a single-solution
+context. A goal with no output variables is in a single-solution context.
+The body of a procedure declared with `cc_multi` or `cc_nondet` is also
+in a single-solution context so, in effect, "cc-ness" propagates up the
+call graph up to `main/2`. For more information about single-solution
+contexts, please see the reference manual.
 
 
 Printing solutions as they are found
