@@ -49,12 +49,14 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Zebra puzzle]]
 
-  * uniqueness
+  * [[Insts]]
 
   * higher-order programming
       - foldl
       - currying
       - lambda
+
+  * uniqueness
 
   * maps
 
@@ -93,7 +95,5 @@ The expected audience is someone with some or a lot of programming experience, p
   * debugging
 
   * profiling
-
-  * insts
 
   * glossary
