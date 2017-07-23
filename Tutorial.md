@@ -51,10 +51,7 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Insts]]
 
-  * higher-order programming
-      - foldl
-      - currying
-      - lambda
+  * [[Higher-order programming]]
 
   * uniqueness
 
