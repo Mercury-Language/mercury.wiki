@@ -61,17 +61,11 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * processing command line options
 
-  * modules
-      - interface and implementation
-      - imports
-      - module qualification
-      - building multi-module programs (mmc --make, mmc -f)
-      - sub modules
-      - nested modules
-      - mutable variables
+  * [[Modules]]
+
+  * abstract types
 
   * more on types (separate pages for each)
-      - abstract types (needs modules to make sense)
       - record syntax
       - univ
       - existentially-quantified types
@@ -80,6 +74,8 @@ The expected audience is someone with some or a lot of programming experience, p
   * type classes
 
   * exceptions
+
+  * mutable variables
 
   * purity
 
