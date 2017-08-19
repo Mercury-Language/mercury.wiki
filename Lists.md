@@ -435,7 +435,7 @@ merge_sort(List, SortedList) :-
 `det_split_list(N, List, Start, End)` splits `List` into two lists
 `Start` and `End`, where `Start` has length `N`. You might wonder why
 it has a "det" prefix. There is a semidet predicate `split_list/4`
-whic fails if `List` has fewer than `N` elements. `det_split_list/4`
+which fails if `List` has fewer than `N` elements. `det_split_list/4`
 throws an exception instead of failing. We don't want to deal with a
 failure here (it can't happen anyway) so we use `det_split_list/4`.
 
