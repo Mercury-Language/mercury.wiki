@@ -253,22 +253,33 @@ This mode can only be called when it is known that the first argument is
 a non-empty list. As it will never fail, its determinism can be tightened
 to `det`, a nice improvement.
 
-We can improve things a little more (this is going beyond what most
+We can improve things a little more (but this is going beyond what most
 Mercury code does). The output argument of `head/2` has final inst
 `ground` so even if the caller had a more precise inst for the first
 argument, when `head/2` returns, the caller will get back an element
 with inst `ground`.
 
 To retain the inst information from the first to the second argument,
-we can use an inst parameter in the mode declaration:
+we can make use of inst parameters.
+First, we need to provide a parameterised definition of `non_empty_list`.
+
+```mercury
+:- inst non_empty_list(Inst)
+    --->    [Inst | list(Inst)].
+```
+
+Then we can use that inst in the mode declaration of `head/2`.
 
 ```mercury
 :- mode head(in(non_empty_list(I)), out(I)) is det.
 ```
 
-The inst `I`, which approximates elements of the list term, will become
-the inst of the element that `head/2` returns. `I` is also constrained
-to be *compatible* with `ground`; see "Constrained polymorphic modes"
+The inst variable `I` approximates the instantiation state of every
+element of the input list. `head/2` binds the second argument to an
+element of the input list so, when it returns, the instantiation state
+of the second argument can also be approximated by `I`.
+There is also an implicit constraint that `I` must be *compatible* with
+`ground`, e.g. not free or unique. See "Constrained polymorphic modes"
 in the reference manual for more information.
 
 
