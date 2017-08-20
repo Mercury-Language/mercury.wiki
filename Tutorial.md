@@ -63,7 +63,7 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Modules]]
 
-  * abstract types
+  * [[Abstract types]]
 
   * more on types (separate pages for each)
       - record syntax
