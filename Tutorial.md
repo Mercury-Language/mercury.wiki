@@ -55,7 +55,7 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * uniqueness
 
-  * maps
+  * [[Maps]]
 
   * sets
 
