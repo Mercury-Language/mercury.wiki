@@ -65,13 +65,13 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Abstract types]]
 
-  * more on types (separate pages for each)
-      - record syntax
-      - univ
-      - existentially-quantified types
-      - user-defined equality and comparison
+  * [[Existential types]]
 
   * type classes
+
+  * record syntax
+
+  * user-defined equality and comparison
 
   * exceptions
 
