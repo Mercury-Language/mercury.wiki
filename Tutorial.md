@@ -67,7 +67,7 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * [[Existential types]]
 
-  * type classes
+  * [[Type classes]]
 
   * record syntax
 
