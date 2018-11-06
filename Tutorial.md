@@ -73,6 +73,8 @@ The expected audience is someone with some or a lot of programming experience, p
 
   * user-defined equality and comparison
 
+  * [[Committed choice nondeterminism]]
+
   * exceptions
 
   * mutable variables
