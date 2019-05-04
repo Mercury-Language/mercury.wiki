@@ -56,7 +56,7 @@ and platform. When targeting C, `int` may be 32 or 64 bits wide.
 When targeting Java or C# `int` is 32 bits wide, in line with the `int`
 type in those languages.
 32-bit integers range from -2<sup>32</sup> to 2<sup>32</sup>-1 while 64-bit integers range
-from -2<sup>64</sup> to -2<sup>64</sup>-1 (assuming two's complement representation).
+from -2<sup>64</sup> to 2<sup>64</sup>-1 (assuming two's complement representation).
 
 
 float
