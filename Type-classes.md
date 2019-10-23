@@ -291,7 +291,7 @@ Existential type class constraints
 
 We previously said that `<=` introduces type class constraints.
 More specifically, they introduce *universal* type class constraints.
-Universal type class constraints are must be satisfied by the *caller* of a
+Universal type class constraints must be satisfied by the *caller* of a
 predicate or function.
 
 The other type of type class constraints are *existential* type class
