@@ -38,7 +38,7 @@ Examples of instantiatedness trees, or "insts", in concrete Mercury syntax:
 
 The last example shows that insts were designed to be capable of
 expressing partially instantiated data structures (data structures
-with holes). However, partially instantiation is not supported by the
+with holes). However, partial instantiation is not supported by the
 current Mercury compiler.
 
 
