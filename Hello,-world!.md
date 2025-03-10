@@ -26,7 +26,7 @@ If all goes well, it will produce an executable that you can run:
     ./hello
 
 
-Program structure
+Program structur
 -----------------
 
 Mercury programs are organised into modules. The first line declares a
